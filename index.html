@@ -1,1 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="videos-container">
+            <!-- Vídeo 1 -->
+            <div class="video-card">
+                <video autoplay loop muted playsinline controls preload="metadata">
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo.
+                </video>
+                
+                <div class="video-info">
+                    <div class="user-info">
+                        <div class="avatar">👤</div>
+                        <div class="user-details">
+                            <h4>@usuario1</h4>
+                            <p>Meu primeiro vídeo no TikTok! 🎉</p>
+                        </div>
+                        <button class="follow-btn">Seguir</button>
+                    </div>
+                </div>
 
+                <div class="actions">
+                    <button class="action-btn like-btn" onclick="toggleLike(this)">
+                        <i class="fas fa-heart"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn comment-btn" onclick="openComments(this)">
+                        <i class="fas fa-comment"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn share-btn" onclick="shareVideo(this)">
+                        <i class="fas fa-share"></i>
+                        <span class="count">0</span>
+                    </button>
+                </div>
+
+                <!-- Seção de comentários -->
+                <div class="comments-section hidden">
+                    <div class="comments-list">
+                        <div class="comment">
+                            <strong>@amigo:</strong> Muito legal! 🔥
+                        </div>
+                        <div class="comment">
+                            <strong>@outro:</strong> Adorei! 👏
+                        </div>
+                    </div>
+                    <div class="comment-input">
+                        <input type="text" placeholder="Adicionar comentário...">
+                        <button onclick="addComment(this)">Enviar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 2 -->
+            <div class="video-card">
+                <video autoplay loop muted playsinline controls preload="metadata">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo.
+                </video>
+                
+                <div class="video-info">
+                    <div class="user-info">
+                        <div class="avatar">🎬</div>
+                        <div class="user-details">
+                            <h4>@filmmaker</h4>
+                            <p>Produção de qualidade! 🎥✨</p>
+                        </div>
+                        <button class="follow-btn">Seguir</button>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="action-btn like-btn" onclick="toggleLike(this)">
+                        <i class="fas fa-heart"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn comment-btn" onclick="openComments(this)">
+                        <i class="fas fa-comment"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn share-btn" onclick="shareVideo(this)">
+                        <i class="fas fa-share"></i>
+                        <span class="count">0</span>
+                    </button>
+                </div>
+
+                <!-- Seção de comentários -->
+                <div class="comments-section hidden">
+                    <div class="comments-list">
+                        <div class="comment">
+                            <strong>@cinéfilo:</strong> Cinematografia perfeita! 🎞️
+                        </div>
+                    </div>
+                    <div class="comment-input">
+                        <input type="text" placeholder="Adicionar comentário...">
+                        <button onclick="addComment(this)">Enviar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 3 -->
+            <div class="video-card">
+                <video autoplay loop muted playsinline controls preload="metadata">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo.
+                </video>
+                
+                <div class="video-info">
+                    <div class="user-info">
+                        <div class="avatar">🌍</div>
+                        <div class="user-details">
+                            <h4>@natureza</h4>
+                            <p>Belezas da natureza! 🦁🌿</p>
+                        </div>
+                        <button class="follow-btn">Seguir</button>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="action-btn like-btn" onclick="toggleLike(this)">
+                        <i class="fas fa-heart"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn comment-btn" onclick="openComments(this)">
+                        <i class="fas fa-comment"></i>
+                        <span class="count">0</span>
+                    </button>
+                    
+                    <button class="action-btn share-btn" onclick="shareVideo(this)">
+                        <i class="fas fa-share"></i>
+                        <span class="count">0</span>
+                    </button>
+                </div>
+
+                <!-- Seção de comentários -->
+                <div class="comments-section hidden">
+                    <div class="comments-list">
+                        <div class="comment">
+                            <strong>@ecologia:</strong> Que maravilha! 😍🌍
+                        </div>
+                        <div class="comment">
+                            <strong>@leão:</strong> Animais incríveis! 🦁
+                        </div>
+                    </div>
+                    <div class="comment-input">
+                        <input type="text" placeholder="Adicionar comentário...">
+                        <button onclick="addComment(this)">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
